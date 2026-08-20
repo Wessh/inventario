@@ -4,11 +4,11 @@ Aplicativo mobile desenvolvido como projeto de estudo.
 
 ## Problema
 
-    O controle manual de estoque dificulta o acompanhamento dos produtos e pode gerar erros, perdas e divergências na quantidade disponível.
+O controle manual de estoque dificulta o acompanhamento dos produtos e pode gerar erros, perdas e divergências na quantidade disponível.
 
 ## Solução
 
-    Desenvolvimento de um aplicativo que facilita o controle do estoque, permitindo filtrar produtos por quantidade, marca, categoria e nome, além de editar e remover itens.
+Desenvolvimento de um aplicativo que facilita o controle do estoque, permitindo filtrar produtos por quantidade, marca, categoria e nome, além de editar e remover itens.
 
 ## Funcionalidades
 
