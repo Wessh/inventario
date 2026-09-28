@@ -48,5 +48,8 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "overrides": {
+    "image-size": "^2.0.4"
   }
 }
